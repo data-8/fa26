@@ -30,7 +30,7 @@ extra_days_col2:
     title: "Classification (due 12/6)"
     label: homework
     num: 11
-    link: 
+    link: https://data8.datahub.berkeley.edu/hub/user-redirect/git-pull?repo=https%3A%2F%2Fgithub.com%2Fdata-8%2Fmaterials-fa26&branch=main&urlpath=tree%2Fmaterials-fa26%2Fhw%2Fhw11%2Fhw11.ipynb
   - date: 2026-12-4
     title: "Extra Credit (due 12/9)"
     label: homework
