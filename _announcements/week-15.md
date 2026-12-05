@@ -8,4 +8,4 @@ date: 2026-11-30
 
 {{site.links.hw.hw11}} has been released and is due on Sunday, December 6 @ 10 AM.
 
-Completeing the forms in {{site.links.hw.hw12}} is Extra Credit, due on Friday, December 9 @ 5 PM.
+Completeing the forms in {{site.links.hw.hw12}} is Extra Credit, due on Wednesday, December 9 @ 5 PM.
