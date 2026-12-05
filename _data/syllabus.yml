@@ -35,7 +35,7 @@ extra_days_col2:
     title: "Extra Credit (due 12/9)"
     label: homework
     num: 12
-    link:
+    link: https://www.pensive.com/student/classes/data8_fa26/my-assignments/online/7cb6767b-8a3f-48b3-ad96-c0684965576f/submit
   - date: 2026-12-15
     title: "Final Exam (11:30 AM - 2:30 PM)"
     label: exam
