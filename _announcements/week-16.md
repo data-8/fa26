@@ -1,7 +1,7 @@
 ---
 title: Week 16
 week: 16
-date: 2026-11-30
+date: 2026-12-07
 ---
 
 **The Final Exam will be on Tuesday, December 15, 11:30 AM - 2:30 PM.**
